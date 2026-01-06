@@ -1,0 +1,22 @@
+# Fichiers compilés Java
+*.class
+
+# Fichiers de build
+*.jar
+*.war
+*.ear
+
+# Fichiers IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
